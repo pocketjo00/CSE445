@@ -1,0 +1,133 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<Hotels xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:noNamespaceSchemaLocation="Hotels.xsd">
+
+	<Hotel NearestAirport="Kona International Airport" Rating="4.2">
+		<Name>Four Seasons Resort Hualalai</Name>
+		<Phone>808-325-8000</Phone>
+		<Address>
+			<Number>72-100</Number>
+			<Street>Ka'upulehu Drive</Street>
+			<City>Kailua-Kona</City>
+			<State>HI</State>
+			<Zip>96740</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel NearestAirport="La Guardia" Rating="4.6">
+		<Name>The Ritz-Carlton</Name>
+		<Phone>212-308-9100</Phone>
+		<Address>
+			<Number>50</Number>
+			<Street>Central Park S</Street>
+			<City>New York</City>
+			<State>NY</State>
+			<Zip>100019</Zip>
+		</Address>
+	</Hotel>
+	
+	
+
+	<Hotel NearestAirport="Aspen/Pitken County Airport" Rating="4.7">
+		<Name>The Little Nell</Name>
+		<Phone>970-920-4600</Phone>
+		<Address>
+			<Number>675</Number>
+			<Street>E Duramt Ave</Street>
+			<City>Aspen</City>
+			<State>CO</State>
+			<Zip>81611</Zip>
+		</Address>
+	</Hotel>
+
+	
+	
+	<Hotel NearestAirport="Los Angeles International Airport" Rating="4.7">
+		<Name>The Beverly Hills Hotel</Name>
+		<Phone>310-276-2251</Phone>
+		<Address>
+			<Number>9641</Number>
+			<Street>Sunset Blvd</Street>
+			<City>Beverly Hills</City>
+			<State>CA</State>
+			<Zip>90210</Zip>
+		</Address>
+	</Hotel>
+
+	
+	<Hotel NearestAirport="McClellan-Palomar Airport" Rating="4.8">
+		<Name>Rancho Valencia Resort and Spa</Name>
+		<Phone>858-756-1123</Phone>
+		<Address>
+			<Number>5921</Number>
+			<Street>Valencia Cir</Street>
+			<City>Rancho Santa Fe</City>
+			<State>CA</State>
+			<Zip>92067</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel NearestAirport="Boston Logan International Airport" Rating="4.7">
+		<Name>Four Seasons Hotel One</Name>
+		<Phone>617-377-4888</Phone>
+		<Address>
+			<Number>1</Number>
+			<Street>Dalton St</Street>
+			<City>Boston</City>
+			<State>MA</State>
+			<Zip>02115</Zip>
+		</Address>
+	</Hotel>
+
+	
+	<Hotel NearestAirport="San Antonio International Airport">
+		<Name>Hotel Emma</Name>
+		<Phone>210-448-8300</Phone>
+		<Address>
+			<Number>136</Number>
+			<Street>Grayson St</Street>
+			<City>San Antonio</City>
+			<State>TX</State>
+			<Zip>78215</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel NearestAirport="Chicago Midway International Airport" Rating="4.7">
+		<Name>The Langham</Name>
+		<Phone>312-923-9988</Phone>
+		<Address>
+			<Number>330</Number>
+			<Street>N Wabash Ave</Street>
+			<City>Chicago</City>
+			<State>IL</State>
+			<Zip>60611</Zip>
+		</Address>
+	</Hotel>
+
+	<Hotel NearestAirport="McGhee Tyson Airport" Rating="4.7">
+		<Name>Blackberry Farm</Name>
+		<Phone>800-557-8864</Phone>
+		<Address>
+			<Number>1471</Number>
+			<Street>W Millers Cove Rd</Street>
+			<City>Walland</City>
+			<State>TN</State>
+			<Zip>37886</Zip>
+		</Address>
+	</Hotel>
+	
+
+	<Hotel NearestAirport="Miami International Airport" Rating="4.6">
+		<Name>Faena Hotel Miami Beach</Name>
+		<Phone>305-534-8800</Phone>
+		<Address>
+			<Number>3201</Number>
+			<Street>Collins Ave</Street>
+			<City>Miami Beach</City>
+			<State>FL</State>
+			<Zip>33140</Zip>
+		</Address>
+		
+	</Hotel>
+
+</Hotels>
