@@ -1,6 +1,7 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <Hotels xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
-        xsi:noNamespaceSchemaLocation="Hotels.xsd">
+        xmlns="http://venus.sod.asu.edu/WSRepository/xml"
+        xsi:schemaLocation="http://venus.sod.asu.edu/WSRepository/xml https://pocketjo00.github.io/1228250051/Hotels.xsd">
 
 	<Hotel NearestAirport="Kona International Airport" Rating="4.2">
 		<Name>Four Seasons Resort Hualalai</Name>
